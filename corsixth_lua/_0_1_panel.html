@@ -182,12 +182,12 @@ and if so, shortens it enough to fit including "..." at the end<br/><br/>
  <tr>
  <td class="n">line</td>
  <td class="t">string</td>
- <td class="d"> the line to modify</td>
+ <td class="d">the line to modify</td>
  </tr>
  <tr>
  <td class="n">limit</td>
  <td class="t">integer</td>
- <td class="d"> the maximum length in pixels the line should have</td>
+ <td class="d">the maximum length in pixels the line should have</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -220,23 +220,23 @@ and if so, shortens it enough to fit including "..." at the end<br/><br/>
  </tr>
  <tr>
  <td class="n">canvas</td>
- <td class="t">Panel&nbsp;or&nbsp;nil</td>
- <td class="d"> The canvas to draw on (can be nil for test)</td>
+ <td class="t">Panel|nil</td>
+ <td class="d">The canvas to draw on (can be nil for test)</td>
  </tr>
  <tr>
  <td class="n">x</td>
  <td class="t">number</td>
- <td class="d"> x position to start drawing on</td>
+ <td class="d">x position to start drawing on</td>
  </tr>
  <tr>
  <td class="n">y</td>
  <td class="t">number</td>
- <td class="d"> y position to start drawing on</td>
+ <td class="d">y position to start drawing on</td>
  </tr>
  <tr>
  <td class="n">limit</td>
- <td class="t">number</td>
- <td class="d"> limit after which line and which character on that line to stop drawing in format (integer, integer)</td>
+ <td class="t">number[]</td>
+ <td class="d">limit after which line and which character on that line to stop drawing in format (integer, integer)</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -396,7 +396,7 @@ and if so, shortens it enough to fit including "..." at the end<br/><br/>
  <tr>
  <td class="n">mode</td>
  <td class="t">boolean</td>
- <td class="d"> true to activate, false to deactivate.</td>
+ <td class="d">true to activate, false to deactivate.</td>
  </tr>
  </table>
  </p><p>
@@ -418,12 +418,12 @@ Note: This works only with ColourPanel and BevelPanel, not normal (sprite) panel
  <tr>
  <td class="n">col</td>
  <td class="t">?</td>
- <td class="d">? (THRgba) Colour given as a table with three fields red, green and blue, each an integer value in [0, 255].</td>
+ <td class="d">(THRgba) Colour given as a table with three fields red, green and blue, each an integer value in [0, 255].</td>
  </tr>
  <tr>
  <td class="n">preserve_disable</td>
  <td class="t">?</td>
- <td class="d">? (boolean) If true, do not adjust the panel's disabled colour.</td>
+ <td class="d">(boolean) If true, do not adjust the panel's disabled colour.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -464,12 +464,12 @@ current mouse position.<br/><br/>
  <tr>
  <td class="n">x</td>
  <td class="t">?</td>
- <td class="d">? (number) co-ordinate position</td>
+ <td class="d">(number) co-ordinate position</td>
  </tr>
  <tr>
  <td class="n">y</td>
  <td class="t">?</td>
- <td class="d">? (number) co-ordinate position</td>
+ <td class="d">(number) co-ordinate position</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -506,17 +506,17 @@ Defaults to "left"<br/><br/>
  <tr>
  <td class="n">label</td>
  <td class="t">string</td>
- <td class="d"> The text to be drawn on top of the label.</td>
+ <td class="d">The text to be drawn on top of the label.</td>
  </tr>
  <tr>
  <td class="n">font</td>
  <td class="t">?</td>
- <td class="d">? (THFont) The font to use. Default is Font01V in QData.</td>
+ <td class="d">(THFont) The font to use. Default is Font01V in QData.</td>
  </tr>
  <tr>
  <td class="n">align</td>
  <td class="t">?</td>
- <td class="d">? (THFontAlign)</td>
+ <td class="d">(THFontAlign)</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -550,12 +550,12 @@ Defaults to "left"<br/><br/>
  <tr>
  <td class="n">x</td>
  <td class="t">number</td>
- <td class="d"> New horizontal position of the panel.</td>
+ <td class="d">New horizontal position of the panel.</td>
  </tr>
  <tr>
  <td class="n">y</td>
  <td class="t">number</td>
- <td class="d"> New vertical position of the panel.</td>
+ <td class="d">New vertical position of the panel.</td>
  </tr>
  </table>
  </p><p>
@@ -576,12 +576,12 @@ Defaults to "left"<br/><br/>
  <tr>
  <td class="n">width</td>
  <td class="t">int</td>
- <td class="d"> New width of the panel.</td>
+ <td class="d">New width of the panel.</td>
  </tr>
  <tr>
  <td class="n">height</td>
  <td class="t">int</td>
- <td class="d"> New height of the panel.</td>
+ <td class="d">New height of the panel.</td>
  </tr>
  </table>
  </p><p>
@@ -638,17 +638,17 @@ current mouse position.<br/><br/>
  <tr>
  <td class="n">tooltip</td>
  <td class="t">string</td>
- <td class="d"> text to display</td>
+ <td class="d">text to display</td>
  </tr>
  <tr>
  <td class="n">x</td>
  <td class="t">?</td>
- <td class="d">? (number) co-ordinate position</td>
+ <td class="d">(number) co-ordinate position</td>
  </tr>
  <tr>
  <td class="n">y</td>
  <td class="t">?</td>
- <td class="d">? (number) co-ordinate position</td>
+ <td class="d">(number) co-ordinate position</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -682,7 +682,7 @@ current mouse position.<br/><br/>
  <tr>
  <td class="n">visibility</td>
  <td class="t">boolean</td>
- <td class="d"> New visibility of the panel.</td>
+ <td class="d">New visibility of the panel.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>

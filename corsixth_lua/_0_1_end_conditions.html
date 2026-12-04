@@ -80,17 +80,17 @@
  <tr>
  <td class="n">level_config</td>
  <td class="t">table</td>
- <td class="d"> The map's level_config, containing criteria.</td>
+ <td class="d">The map's level_config, containing criteria.</td>
  </tr>
  <tr>
  <td class="n">level_number</td>
  <td class="t">integer</td>
- <td class="d"> The number of the map, if playing a campaign.</td>
+ <td class="d">The number of the map, if playing a campaign.</td>
  </tr>
  <tr>
  <td class="n">freebuild</td>
  <td class="t">boolean</td>
- <td class="d"> The free build status of the world</td>
+ <td class="d">The free build status of the world</td>
  </tr>
  </table>
  </p><p>
@@ -110,22 +110,22 @@
  <tr>
  <td class="n">hospital</td>
  <td class="t">Hospital</td>
- <td class="d"> The hospital of the tests.</td>
+ <td class="d">The hospital of the tests.</td>
  </tr>
  <tr>
  <td class="n">lose_table</td>
  <td class="t">table</td>
- <td class="d"> A group of lose conditions from level_config.</td>
+ <td class="d">A group of lose conditions from level_config.</td>
  </tr>
  <tr>
  <td class="n">report</td>
  <td class="t">?</td>
- <td class="d">? (boolean) Whether a report table will be returned.</td>
+ <td class="d">(boolean) Whether a report table will be returned.</td>
  </tr>
  <tr>
  <td class="n">baseline_start</td>
  <td class="t">?</td>
- <td class="d">? (boolean) Use the start attribute for calculating progress, not boundary</td>
+ <td class="d">(boolean) Use the start attribute for calculating progress, not boundary</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -158,12 +158,12 @@
  <tr>
  <td class="n">hospital</td>
  <td class="t">Hospital</td>
- <td class="d"> The hospital of the tests.</td>
+ <td class="d">The hospital of the tests.</td>
  </tr>
  <tr>
  <td class="n">win_table</td>
  <td class="t">table</td>
- <td class="d"> A group of win conditions from level_config</td>
+ <td class="d">A group of win conditions from level_config</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -197,7 +197,7 @@
  <tr>
  <td class="n">hospital</td>
  <td class="t">Hospital</td>
- <td class="d"> The hospital of the tests.</td>
+ <td class="d">The hospital of the tests.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -235,22 +235,22 @@ ie more groups of conditions that lead to loss than win.<br/><br/>
  <tr>
  <td class="n">criteria_tbl</td>
  <td class="t">table</td>
- <td class="d"> The map's win or lose criteria.</td>
+ <td class="d">The map's win or lose criteria.</td>
  </tr>
  <tr>
  <td class="n">goals</td>
  <td class="t">table</td>
- <td class="d"> The class table to fill</td>
+ <td class="d">The class table to fill</td>
  </tr>
  <tr>
  <td class="n">start</td>
  <td class="t">table</td>
- <td class="d"> The starting values of the hospital attributes</td>
+ <td class="d">The starting values of the hospital attributes</td>
  </tr>
  <tr>
  <td class="n">win</td>
- <td class="t">boolean</td>
- <td class="d"> If the win goals are being filled this time</td>
+ <td class="t">boolean?</td>
+ <td class="d">If the win goals are being filled this time</td>
  </tr>
  </table>
  </p><p>
@@ -271,7 +271,7 @@ ie more groups of conditions that lead to loss than win.<br/><br/>
  <tr>
  <td class="n">hospital</td>
  <td class="t">Hospital</td>
- <td class="d"> The hospital of the tests.</td>
+ <td class="d">The hospital of the tests.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -304,8 +304,8 @@ ie more groups of conditions that lead to loss than win.<br/><br/>
  </tr>
  <tr>
  <td class="n">hospital</td>
- <td class="t">?</td>
- <td class="d">Hospital # The player's hospital</td>
+ <td class="t">Hospital</td>
+ <td class="d"># The player's hospital</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -339,12 +339,12 @@ ie more groups of conditions that lead to loss than win.<br/><br/>
  <tr>
  <td class="n">hospital</td>
  <td class="t">Hospital</td>
- <td class="d"> The hospital of the tests.</td>
+ <td class="d">The hospital of the tests.</td>
  </tr>
  <tr>
  <td class="n">baseline_start</td>
  <td class="t">boolean</td>
- <td class="d"> Use the start attribute for calculating progress, not boundary</td>
+ <td class="d">Use the start attribute for calculating progress, not boundary</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
