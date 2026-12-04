@@ -48,7 +48,7 @@
  <a href="_0_1_hospital.html#_0_1_hospital_1__get_average_humanoids_attribute">_getAverageHumanoidsAttribute</a>(<span class="p">humanoids</span>, <span class="p">attribute</span>, <span class="p">default_value</span>, <span class="p">min_count</span>)
  </li>
  <li class="self">
- <a href="_0_1_hospital.html#_0_1_hospital_1__get_wall_tiles_without_rathole">_getWallTilesWithoutRathole</a>(<span class="p">visible_only</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance</span>)
+ <a href="_0_1_hospital.html#_0_1_hospital_1__get_wall_tiles_without_rathole">_getWallTilesWithoutRathole</a>(<span class="p">visible_only</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance?</span>)
  </li>
  <li class="self">
  <a href="_0_1_hospital.html#_0_1_hospital_1__has_rathole_route">_hasRatholeRoute</a>()
@@ -234,7 +234,7 @@
  <a href="_0_1_hospital.html#_0_1_hospital_1get_treatment_price">getTreatmentPrice</a>(<span class="p">disease</span>)
  </li>
  <li class="self">
- <a href="_0_1_hospital.html#_0_1_hospital_1get_wall_tiles">getWallTiles</a>(<span class="p">visible_wall</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance</span>)
+ <a href="_0_1_hospital.html#_0_1_hospital_1get_wall_tiles">getWallTiles</a>(<span class="p">visible_wall</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance?</span>)
  </li>
  <li class="self">
  <a href="_0_1_hospital.html#_0_1_hospital_1get_walls_around">getWallsAround</a>(<span class="p">x</span>, <span class="p">y</span>)
@@ -841,7 +841,7 @@ towards the default if there are not enough humanoids in the hospital.</td>
  </p>
  </div>
  <div class="method">
- <h5><a name="_0_1_hospital_1__get_wall_tiles_without_rathole">function Hospital:_getWallTilesWithoutRathole(<span class="p">visible_only</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance</span>)</a></h5>
+ <h5><a name="_0_1_hospital_1__get_wall_tiles_without_rathole">function Hospital:_getWallTilesWithoutRathole(<span class="p">visible_only</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance?</span>)</a></h5>
  <p>
  Retrieve all wall tiles not containing a rathole from a given starting
 point using Manhattan distance or all wall tiles if no distance is specified<br/><br/>
@@ -868,9 +868,9 @@ point using Manhattan distance or all wall tiles if no distance is specified<br/
  <td class="d"># Starting y co-ordinate</td>
  </tr>
  <tr>
- <td class="n">look_distance</td>
- <td class="t">?</td>
- <td class="d">number # How many tiles to look from starting point</td>
+ <td class="n">look_distance?</td>
+ <td class="t">number</td>
+ <td class="d"># How many tiles to look from starting point</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -2089,7 +2089,7 @@ Treatment charge should never be less than the starting price if reputation fall
  </p>
  </div>
  <div class="method">
- <h5><a name="_0_1_hospital_1get_wall_tiles">function Hospital:getWallTiles(<span class="p">visible_wall</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance</span>)</a></h5>
+ <h5><a name="_0_1_hospital_1get_wall_tiles">function Hospital:getWallTiles(<span class="p">visible_wall</span>, <span class="p">start_x</span>, <span class="p">start_y</span>, <span class="p">look_distance?</span>)</a></h5>
  <p>
  Retrieve all wall tiles from a given starting point using Manhattan distance
 or all wall tiles if no distance is specified<br/><br/>
@@ -2116,9 +2116,9 @@ or all wall tiles if no distance is specified<br/><br/>
  <td class="d"># Starting y co-ordinate</td>
  </tr>
  <tr>
- <td class="n">look_distance</td>
- <td class="t">?</td>
- <td class="d">number # How many tiles to look from starting point</td>
+ <td class="n">look_distance?</td>
+ <td class="t">number</td>
+ <td class="d"># How many tiles to look from starting point</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
