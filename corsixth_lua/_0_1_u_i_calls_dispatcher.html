@@ -24,7 +24,7 @@
  <h2 class="class">UICallsDispatcher Class</h2>
 <h3 class="class">Calls Dispatcher Window</h3> 
 <div class="class_info">
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L23">line 23 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L24">line 24 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  <br/><strong>Inheritance:</strong> <a href="_0_1_u_i_calls_dispatcher.html">UICallsDispatcher</a>
  » <a href="_0_1_u_i_resizable.html">UIResizable</a>
  » <a href="_0_1_window.html">Window</a>
@@ -88,6 +88,10 @@
  <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1build_dialog">buildDialog</a>()
  (inherited from <a href="_0_1_u_i_resizable.html">UIResizable</a>)
  </li>
+ <li class="inherited">
+ <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1button_back">buttonBack</a>()
+ (inherited from <a href="_0_1_u_i_resizable.html">UIResizable</a>)
+ </li>
  <li class="self">
  <a href="_0_1_u_i_calls_dispatcher.html#_0_1_u_i_calls_dispatcher_1close">close</a>()
  (overrides <a href="_0_1_window.html#_0_1_window_1close">Window:close</a>)
@@ -96,7 +100,7 @@
  <a href="_0_1_u_i_calls_dispatcher.html#_0_1_u_i_calls_dispatcher_1create_controls">createControls</a>()
  </li>
  <li class="inherited">
- <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1create_options_element">createOptionsElement</a>(<span class="p">option_label</span>, <span class="p">option_tooltip</span>, <span class="p">setting_label</span>, <span class="p">setting_tooltip</span>, <span class="p">setting_colours</span>, <span class="p">callback</span>, <span class="p">toggle_state</span>, <span class="p">default_value</span>, <span class="p">reset_func</span>)
+ <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1create_options_element">createOptionsElement</a>(<span class="p">option_label</span>, <span class="p">option_tooltip</span>, <span class="p">setting_label</span>, <span class="p">setting_tooltip</span>, <span class="p">setting_colours</span>, <span class="p">unicode</span>, <span class="p">callback</span>, <span class="p">toggle_state</span>, <span class="p">default_value</span>, <span class="p">reset_func</span>)
  (inherited from <a href="_0_1_u_i_resizable.html">UIResizable</a>)
  </li>
  <li class="inherited">
@@ -320,9 +324,6 @@
  <li><span class="p">built_in_font</span>
  (*)
  </li>
- <li><span class="p">buttonBack</span>
- (*)
- </li>
  <li><span class="p">buttons</span>
  (*)
  </li>
@@ -477,20 +478,20 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L48">line 48 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L49">line 49 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_calls_dispatcher_1close">function UICallsDispatcher:close()</a></h5>
  <p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1close">Window:close</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L185">line 185 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L189">line 189 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_calls_dispatcher_1create_controls">function UICallsDispatcher:createControls()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L72">line 72 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L73">line 73 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -510,7 +511,7 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L152">line 152 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L153">line 153 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -530,7 +531,7 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L141">line 141 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L142">line 142 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -550,19 +551,19 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L147">line 147 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L148">line 148 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_calls_dispatcher_1scrollbar_change">function UICallsDispatcher:scrollbarChange()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L166">line 166 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L170">line 170 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_calls_dispatcher_1update">function UICallsDispatcher:update()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L118">line 118 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua#L119">line 119 of Lua/dialogs/resizables/calls_dispatcher.lua</a>.
  </p>
  </div>
 </div>

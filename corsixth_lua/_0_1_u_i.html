@@ -24,7 +24,7 @@
  <h2 class="class">UI Class</h2>
 <h3 class="class">Top-level container for all other user-interface components.</h3> 
 <div class="class_info">
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L25">line 25 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L24">line 24 of Lua/ui.lua</a>.
  <br/><strong>Inheritance:</strong> <a href="_0_1_u_i.html">UI</a>
  » <a href="_0_1_window.html">Window</a>
  <br/><strong>Subclasses:</strong> <a href="_0_1_game_u_i.html">GameUI</a>
@@ -32,6 +32,9 @@
 <div class="method_list">
  <h4>Method Index</h4>
  <ul>
+ <li class="self">
+ <a href="_0_1_u_i.html#_0_1_u_i_1__choose_menu_background">_chooseMenuBackground</a>()
+ </li>
  <li class="self">
  <a href="_0_1_u_i.html#_0_1_u_i_1__determine_key_pressed">_determineKeyPressed</a>(<span class="p">rawchar</span>, <span class="p">modifiers</span>, <span class="p">btn_maps</span>)
  </li>
@@ -115,9 +118,6 @@
  <li class="inherited">
  <a href="_0_1_window.html#_0_1_window_1get_saved_window_position_name">getSavedWindowPositionName</a>()
  (inherited from <a href="_0_1_window.html">Window</a>)
- </li>
- <li class="self">
- <a href="_0_1_u_i.html#_0_1_u_i_1get_screen_offset">getScreenOffset</a>()
  </li>
  <li class="inherited">
  <a href="_0_1_window.html#_0_1_window_1get_tooltip_at">getTooltipAt</a>(<span class="p">x</span>, <span class="p">y</span>)
@@ -363,7 +363,7 @@
  <a href="_0_1_u_i.html#_0_1_u_i_1toggle_adviser">toggleAdviser</a>()
  </li>
  <li class="self">
- <a href="_0_1_u_i.html#_0_1_u_i_1toggle_capture_mouse">toggleCaptureMouse</a>()
+ <a href="_0_1_u_i.html#_0_1_u_i_1toggle_fullscreen">toggleFullscreen</a>()
  </li>
  <li class="self">
  <a href="_0_1_u_i.html#_0_1_u_i_1toggle_play_announcements">togglePlayAnnouncements</a>()
@@ -486,6 +486,8 @@
  </li>
  <li><span class="p">mouse_released</span>
  </li>
+ <li><span class="p">movie_click</span>
+ </li>
  <li><span class="p">panel_sprites</span>
  (*)
  </li>
@@ -574,7 +576,18 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L141">line 141 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L140">line 140 of Lua/ui.lua</a>.
+ </p>
+ </div>
+ <div class="method">
+ <h5><a name="_0_1_u_i_1__choose_menu_background">function UI:_chooseMenuBackground()</a></h5>
+ <p>
+ Choose a menu background.
+Background images use the name format mainmenu_option_width_height.png.
+A background option is chosen at random. The largest image no taller than
+the current render height is selected. If all images are taller, the
+smallest image for that option is selected.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L516">line 516 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -601,8 +614,7 @@
  <tr>
  <td class="n">btn_maps</td>
  <td class="t">table</td>
- <td class="d"> Used for keydown events only, a table of keys that
-are designated to perform mouse actions.</td>
+ <td class="d"> Used for keydown events only, a table of keys that are designated to perform mouse actions.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -614,13 +626,12 @@ are designated to perform mouse actions.</td>
  </tr>
  <tr>
  <td class="n"></td>
- <td class="t">string, string</td>
- <td class="d">Modified raw character, or false if remapped to a button.
-And lowercase or remapped key</td>
+ <td class="t">string?</td>
+ <td class="d"># And lowercase or remapped key</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L706">line 706 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L769">line 769 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -637,12 +648,12 @@ To pause game if the necessary requirements are met.<br/><br/>
  </tr>
  <tr>
  <td class="n">window</td>
- <td class="t">object</td>
+ <td class="t">Window</td>
  <td class="d"> window added</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1134">line 1134 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1199">line 1199 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -659,20 +670,18 @@ To unpause game if the necessary requirements are met.<br/><br/>
  </tr>
  <tr>
  <td class="n">window</td>
- <td class="t">object</td>
+ <td class="t">Window</td>
  <td class="d"> window to be removed</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1143">line 1143 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1208">line 1208 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1able_to_click_entity">function UI:ableToClickEntity(<span class="p">entity</span>)</a></h5>
  <p>
- Determines if a cursor entity can be clicked
-@param entity (Entity,nil) cursor entity clicked on if any
-@return true if can be clicked on, false otherwise (boolean)<br/><br/>
+ Determines if a cursor entity can be clicked<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -682,18 +691,33 @@ To unpause game if the necessary requirements are met.<br/><br/>
  </tr>
  <tr>
  <td class="n">entity</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Entity</td>
+ <td class="d"> cursor entity clicked on if any</td>
+ </tr>
+ </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">boolean</td>
+ <td class="d"># true if can be clicked on, false otherwise (boolean)</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L916">line 916 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L988">line 988 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1add_key_handler">function UI:addKeyHandler(<span class="p">keys</span>, <span class="p">window</span>, <span class="p">callback</span>, <span class="p">...</span>)</a></h5>
  <p>
- Register a key handler / hotkey for a window.<br/><br/>
+ Register a key handler / hotkey for a window.
+The `keys` is either a single key as string like `"left"` or `"z"` or `"F9"`,
+or an array with modifier(s) and the key (e.g. {"ctrl", "s"}).<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -703,9 +727,8 @@ To unpause game if the necessary requirements are met.<br/><br/>
  </tr>
  <tr>
  <td class="n">keys</td>
- <td class="t">string&nbsp;or&nbsp;or&nbsp;or&nbsp;table</td>
- <td class="d"> The keyboard key which should trigger the callback (for
-example, "left" or "z" or "F9"), or a list with modifier(s) and the key (e.g. {"ctrl", "s"}).</td>
+ <td class="t">string&nbsp;or&nbsp;string</td>
+ <td class="d"> The keyboard key which should trigger the callback (for</td>
  </tr>
  <tr>
  <td class="n">window</td>
@@ -715,31 +738,30 @@ example, "left" or "z" or "F9"), or a list with modifier(s) and the key (e.g. {"
  <tr>
  <td class="n">callback</td>
  <td class="t">function</td>
- <td class="d"> The method to be called on `window` when `key` is
-pressed.</td>
+ <td class="d"> The method to be called on `window` when `key` is pressed.</td>
  </tr>
  <tr>
  <td class="n">...</td>
  <td class="t">?</td>
- <td class="d">Additional arguments to `callback`.</td>
+ <td class="d">any Additional arguments to `callback`.</td>
  </tr>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1add_key_handler">Window:addKeyHandler</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L325">line 325 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L321">line 321 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1add_or_remove_debug_mode_key_handlers">function UI:addOrRemoveDebugModeKeyHandlers()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1174">line 1174 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1239">line 1239 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1add_window">function UI:addWindow(<span class="p">window</span>)</a></h5>
  <p>
- Adds a window to the game<br/><br/>
- This also handles pause and permitted interaction behaviour as required<br/><br/>
+ Adds a window to the game.
+This also handles pause and permitted interaction behaviour as required<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -749,13 +771,13 @@ pressed.</td>
  </tr>
  <tr>
  <td class="n">window</td>
- <td class="t">window</td>
+ <td class="t">Window</td>
  <td class="d"> What is to be displayed</td>
  </tr>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1add_window">Window:addWindow</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1094">line 1094 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1159">line 1159 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -781,14 +803,14 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1after_load">Window:afterLoad</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1183">line 1183 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1248">line 1248 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1any_must_pause_window_open">function UI:anyMustPauseWindowOpen()</a></h5>
  <p>
  Function to check if we have any must pause windows open<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1152">line 1152 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1217">line 1217 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -813,14 +835,14 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L599">line 599 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L667">line 667 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1close_window">function UI:closeWindow()</a></h5>
  <p>
  Closes one window (the topmost / active window, if possible)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1239">line 1239 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1304">line 1304 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -841,7 +863,7 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1draw">Window:draw</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L305">line 305 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L301">line 301 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -861,21 +883,21 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L289">line 289 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L285">line 285 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1exit_application">function UI:exitApplication()</a></h5>
  <p>
  Added this function as quit does not exit the application, it only exits the game to the menu screen<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1276">line 1276 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1341">line 1341 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1fullscreen_hotkey">function UI:fullscreenHotkey()</a></h5>
  <p>
  Dedicated hotkey function for toggling fullscreen<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L651">line 651 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L714">line 714 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -895,40 +917,34 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1162">line 1162 of Lua/ui.lua</a>.
- </p>
- </div>
- <div class="method">
- <h5><a name="_0_1_u_i_1get_screen_offset">function UI:getScreenOffset()</a></h5>
- <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L931">line 931 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1227">line 1227 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1get_window_active_status">function UI:getWindowActiveStatus()</a></h5>
  <p>
  Gets the game window active status<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L971">line 971 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1039">line 1039 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1init_key_and_button_codes">function UI:initKeyAndButtonCodes()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L51">line 51 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L50">line 50 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1make_screenshot">function UI:makeScreenshot()</a></h5>
  <p>
  Perform the Screenshot action (usually by key bind 'global_screenshot')<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1218">line 1218 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1283">line 1283 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_change_resolution">function UI:onChangeResolution()</a></h5>
  <p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_change_resolution">Window:onChangeResolution</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L551">line 551 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L619">line 619 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -958,7 +974,7 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L830">line 830 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L893">line 893 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -984,7 +1000,7 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L728">line 728 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L791">line 791 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1010,7 +1026,7 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L777">line 777 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L840">line 840 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1041,7 +1057,7 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_mouse_down">Window:onMouseDown</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L861">line 861 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L924">line 924 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1077,7 +1093,7 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_mouse_move">Window:onMouseMove</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1035">line 1035 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1103">line 1103 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1108,7 +1124,7 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_mouse_up">Window:onMouseUp</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L886">line 886 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L948">line 948 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1134,35 +1150,36 @@ pressed.</td>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_mouse_wheel">Window:onMouseWheel</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L912">line 912 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L984">line 984 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_pinch_begin">function UI:onPinchBegin()</a></h5>
  <p>
- Process SDL_PINCH_BEGIN events.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1059">line 1059 of Lua/ui.lua</a>.
+ Process `SDL_PINCH_BEGIN` events.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1127">line 1127 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_pinch_end">function UI:onPinchEnd()</a></h5>
  <p>
- Process SDL_PINCH_END events.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1073">line 1073 of Lua/ui.lua</a>.
+ Process `SDL_PINCH_END` events.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1139">line 1139 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_pinch_update">function UI:onPinchUpdate()</a></h5>
  <p>
- Process SDL_PINCH_UPDATE events.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1066">line 1066 of Lua/ui.lua</a>.
+ Process `SDL_PINCH_UPDATE` events.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1133">line 1133 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_text_input">function UI:onTextInput(<span class="p">text</span>)</a></h5>
  <p>
- string containing the input localized according to the keyboard layout<br/><br/>
- the user uses.<br/><br/>
+ Called in-between onKeyDown and onKeyUp. The argument 'text' is a
+string containing the input localized according to the keyboard layout
+the user uses.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -1177,14 +1194,14 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L834">line 834 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L897">line 897 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_tick">function UI:onTick()</a></h5>
  <p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1on_tick">Window:onTick</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1080">line 1080 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1145">line 1145 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1205,7 +1222,7 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L959">line 959 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1027">line 1027 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1225,13 +1242,13 @@ pressed.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1004">line 1004 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1072">line 1072 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_window_maximised">function UI:onWindowMaximised()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1015">line 1015 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1083">line 1083 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1261,7 +1278,7 @@ standard DPI monitor.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L992">line 992 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1060">line 1060 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1292,19 +1309,19 @@ standard DPI monitor.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L977">line 977 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1045">line 1045 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1on_window_restored">function UI:onWindowRestored()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1021">line 1021 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1089">line 1089 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1pause_movie">function UI:pauseMovie()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1293">line 1293 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1358">line 1358 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1340,13 +1357,14 @@ standard DPI monitor.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L254">line 254 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L250">line 250 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1play_sound">function UI:playSound(<span class="p">name</span>, <span class="p">played_callback</span>, <span class="p">played_callback_delay</span>, <span class="p">loops</span>)</a></h5>
  <p>
- Play a sound effect<br/><br/>
+ Play a sound effect.
+The fields are an implementation detail that should not be used outside of the Audio class.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -1357,25 +1375,22 @@ standard DPI monitor.<br/><br/>
  <tr>
  <td class="n">name</td>
  <td class="t">string</td>
- <td class="d"> The name of the sound to be played. Can include
-wildcards (*).</td>
+ <td class="d"> The name of the sound to be played. Can include wildcards (*).</td>
  </tr>
  <tr>
  <td class="n">played_callback</td>
  <td class="t">function</td>
- <td class="d"> A function to be called when the sound has
-finished playing. Can be nil.</td>
+ <td class="d"> A function to be called when the sound has finished playing. Can be nil.</td>
  </tr>
  <tr>
  <td class="n">played_callback_delay</td>
  <td class="t">integer</td>
- <td class="d"> An optional delay in milliseconds
-before the played_callback is called.</td>
+ <td class="d"> An optional delay in milliseconds before the played_callback is called.</td>
  </tr>
  <tr>
  <td class="n">loops</td>
  <td class="t">integer</td>
- <td class="d"> number of times to play the audio. -1 for infinite.</td>
+ <td class="d"> Number of times to play the audio. -1 for infinite.</td>
  </tr>
  </table>
  <strong>&nbsp;Returns:</strong>
@@ -1388,20 +1403,18 @@ before the played_callback is called.</td>
  <tr>
  <td class="n"></td>
  <td class="t">table</td>
- <td class="d">A `sound` table for passing into functions that act on the
-playing sound. The fields are an implementation detail that should not be
-used outside of the Audio class.</td>
+ <td class="d"># A `sound` table for passing into functions that act on the playing sound.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L230">line 230 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L229">line 229 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1quit">function UI:quit()</a></h5>
  <p>
  Triggers quitting the application<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1281">line 1281 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1346">line 1346 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1421,7 +1434,7 @@ used outside of the Audio class.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L586">line 586 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L654">line 654 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1441,13 +1454,13 @@ used outside of the Audio class.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L573">line 573 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L641">line 641 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1release_mouse">function UI:releaseMouse()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L647">line 647 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L710">line 710 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1463,27 +1476,25 @@ used outside of the Audio class.</td>
  </tr>
  <tr>
  <td class="n">keys</td>
- <td class="t">string&nbsp;or&nbsp;or&nbsp;or&nbsp;table</td>
- <td class="d"> The key or list of modifiers+key of a key / window
-pair previously passed to `addKeyHandler`.</td>
+ <td class="t">string&nbsp;or&nbsp;string</td>
+ <td class="d"> The key or list of modifiers+key of a key / window pair previously passed to `addKeyHandler`.</td>
  </tr>
  <tr>
  <td class="n">window</td>
  <td class="t">Window</td>
- <td class="d"> The window of a key / window pair previously passed
-to `addKeyHandler`.</td>
+ <td class="d"> The window of a key / window pair previously passed</td>
  </tr>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1remove_key_handler">Window:removeKeyHandler</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L429">line 429 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L426">line 426 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1remove_window">function UI:removeWindow(<span class="p">closing_window</span>)</a></h5>
  <p>
- Remove a window from the game<br/><br/>
- This also handles pause and permitted interaction behaviour as required<br/><br/>
+ Remove a window from the game.
+This also handles pause and permitted interaction behaviour as required<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -1493,26 +1504,26 @@ to `addKeyHandler`.</td>
  </tr>
  <tr>
  <td class="n">closing_window</td>
- <td class="t">window</td>
+ <td class="t">Window</td>
  <td class="d"> What is to be removed</td>
  </tr>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1remove_window">Window:removeWindow</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1115">line 1115 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1180">line 1180 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1reset_app">function UI:resetApp()</a></h5>
  <p>
  Triggers reset of the application (reloads .lua files)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1271">line 1271 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1336">line 1336 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1run_debug_script">function UI:runDebugScript()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L203">line 203 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L202">line 202 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1532,7 +1543,7 @@ to `addKeyHandler`.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L271">line 271 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L267">line 267 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1552,15 +1563,14 @@ to `addKeyHandler`.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L258">line 258 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L254">line 254 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1set_menu_background">function UI:setMenuBackground()</a></h5>
  <p>
- set game window is selected. If no image fits that criteria the smallest<br/><br/>
- available image is used.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L521">line 521 of Lua/ui.lua</a>.
+ Set the menu background image.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L601">line 601 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1580,7 +1590,7 @@ to `addKeyHandler`.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L631">line 631 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L694">line 694 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1605,8 +1615,21 @@ to `addKeyHandler`.</td>
  <td class="d">?</td>
  </tr>
  </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">boolean</td>
+ <td class="d">success true if toggle succeeded</td>
+ </tr>
+ </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L675">line 675 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L738">line 738 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1627,34 +1650,33 @@ to `addKeyHandler`.</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L965">line 965 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1033">line 1033 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1setup_global_key_handlers">function UI:setupGlobalKeyHandlers()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L214">line 214 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L213">line 213 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1show_lua_console">function UI:showLuaConsole()</a></h5>
  <p>
  Shows the Lua console<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1266">line 1266 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1331">line 1331 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1stop_movie">function UI:stopMovie()</a></h5>
  <p>
  Tries to stop a video, if one is currently playing<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1286">line 1286 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1351">line 1351 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1stop_sound">function UI:stopSound(<span class="p">sound</span>)</a></h5>
  <p>
- Stop the given sound
-see Audio:stopSound<br/><br/>
+ Stop the given sound<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -1669,44 +1691,48 @@ see Audio:stopSound<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L247">line 247 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L243">line 243 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1stop_video">function UI:stopVideo()</a></h5>
  <p>
- Stub for compatibility with savegames r1896-1921<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1299">line 1299 of Lua/ui.lua</a>.
+ -- BEGIN Save game compatibility -----
+This function are merely for save game compatibility.
+And they does not participate in the current game logic.
+Stub for compatibility with savegames r1896-1921<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1364">line 1364 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1toggle_adviser">function UI:toggleAdviser()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1059">line 1059 of Lua/game_ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1077">line 1077 of Lua/game_ui.lua</a>.
  </p>
  </div>
  <div class="method">
- <h5><a name="_0_1_u_i_1toggle_capture_mouse">function UI:toggleCaptureMouse()</a></h5>
+ <h5><a name="_0_1_u_i_1toggle_fullscreen">function UI:toggleFullscreen()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L626">line 626 of Lua/ui.lua</a>.
+ Stub for compatibility with 0.65 savegames and below.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1369">line 1369 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1toggle_play_announcements">function UI:togglePlayAnnouncements()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1070">line 1070 of Lua/game_ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1088">line 1088 of Lua/game_ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1toggle_play_music">function UI:togglePlayMusic()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1075">line 1075 of Lua/game_ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1093">line 1093 of Lua/game_ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1toggle_play_sounds">function UI:togglePlaySounds()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1064">line 1064 of Lua/game_ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/game_ui.lua#L1082">line 1082 of Lua/game_ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1726,8 +1752,21 @@ see Audio:stopSound<br/><br/>
  <td class="d">?</td>
  </tr>
  </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">boolean</td>
+ <td class="d">success true if toggle succeeded</td>
+ </tr>
+ </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L666">line 666 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L729">line 729 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1749,7 +1788,7 @@ dialog without having to worry about a GameUI being present<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1213">line 1213 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1278">line 1278 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1769,7 +1808,7 @@ dialog without having to worry about a GameUI being present<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L590">line 590 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L658">line 658 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -1789,14 +1828,14 @@ dialog without having to worry about a GameUI being present<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L577">line 577 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L645">line 645 of Lua/ui.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_1update_tooltip">function UI:updateTooltip()</a></h5>
  <p>
  Amount of ticks until a tooltip is displayed<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L935">line 935 of Lua/ui.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/ui.lua#L1003">line 1003 of Lua/ui.lua</a>.
  </p>
  </div>
 </div>

@@ -24,7 +24,7 @@
  <h2 class="class">UIChooseFont Class</h2>
 <h3 class="class">Window where the user can choose a font file.</h3> 
 <div class="class_info">
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L26">line 26 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L29">line 29 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
  <br/><strong>Inheritance:</strong> <a href="_0_1_u_i_choose_font.html">UIChooseFont</a>
  » <a href="_0_1_u_i_file_browser.html">UIFileBrowser</a>
  » <a href="_0_1_u_i_resizable.html">UIResizable</a>
@@ -106,7 +106,7 @@
  (overrides <a href="_0_1_window.html#_0_1_window_1close">Window:close</a>)
  </li>
  <li class="inherited">
- <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1create_options_element">createOptionsElement</a>(<span class="p">option_label</span>, <span class="p">option_tooltip</span>, <span class="p">setting_label</span>, <span class="p">setting_tooltip</span>, <span class="p">setting_colours</span>, <span class="p">callback</span>, <span class="p">toggle_state</span>, <span class="p">default_value</span>, <span class="p">reset_func</span>)
+ <a href="_0_1_u_i_resizable.html#_0_1_u_i_resizable_1create_options_element">createOptionsElement</a>(<span class="p">option_label</span>, <span class="p">option_tooltip</span>, <span class="p">setting_label</span>, <span class="p">setting_tooltip</span>, <span class="p">setting_colours</span>, <span class="p">unicode</span>, <span class="p">callback</span>, <span class="p">toggle_state</span>, <span class="p">default_value</span>, <span class="p">reset_func</span>)
  (inherited from <a href="_0_1_u_i_resizable.html">UIResizable</a>)
  </li>
  <li class="inherited">
@@ -483,13 +483,13 @@
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L33">line 33 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L36">line 36 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_choose_font_1choice_made">function UIChooseFont:choiceMade(<span class="p">name</span>)</a></h5>
  <p>
- Function called by clicking button of existing save #num<br/><br/>
+ Process our chosen font selection<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -499,20 +499,20 @@
  </tr>
  <tr>
  <td class="n">name</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">string</td>
+ <td class="d"> The full path to the font</td>
  </tr>
  </table>
  </p><p>
  <strong>Overrides:</strong> <a href="_0_1_u_i_file_browser.html#_0_1_u_i_file_browser_1choice_made">UIFileBrowser:choiceMade</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L48">line 48 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L51">line 51 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_u_i_choose_font_1close">function UIChooseFont:close()</a></h5>
  <p>
  <strong>Overrides:</strong> <a href="_0_1_window.html#_0_1_window_1close">Window:close</a>.<br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L60">line 60 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua#L66">line 66 of Lua/dialogs/resizables/file_browsers/choose_font.lua</a>.
  </p>
  </div>
 </div>

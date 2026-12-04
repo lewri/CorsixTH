@@ -189,11 +189,11 @@
  </li>
  <li><span class="p">ready_to_reveal</span>
  </li>
- <li><span class="p">reputation_hit</span>
- </li>
  <li><span class="p">reputation_loss_minimum</span>
  </li>
  <li><span class="p">revealed</span>
+ </li>
+ <li><span class="p">serious_coverup_failure</span>
  </li>
  <li><span class="p">spread_factor</span>
  </li>
@@ -225,12 +225,25 @@ logic that happens outside this class will call functions contained here.<br/><b
  <tr>
  <td class="n">hospital</td>
  <td class="t">?</td>
- <td class="d">?</td>
+ <td class="d">Hospital</td>
  </tr>
  <tr>
  <td class="n">contagious_patient</td>
  <td class="t">?</td>
- <td class="d">?</td>
+ <td class="d">Patient</td>
+ </tr>
+ </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">Epidemic</td>
+ <td class="d"></td>
  </tr>
  </table>
  </p><p>
@@ -240,31 +253,29 @@ logic that happens outside this class will call functions contained here.<br/><b
  <div class="method">
  <h5><a name="_0_1_epidemic_1__inspector_spawned">function Epidemic:_inspectorSpawned()</a></h5>
  <p>
- Private function to check if a inspector already spawned.
-@return (boolean) true if spawned already, false if not<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L564">line 564 of Lua/epidemic.lua</a>.
+ Private function to check if a inspector already spawned.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L562">line 562 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1__is_cover_up_active">function Epidemic:_isCoverUpActive()</a></h5>
  <p>
- Private function to check if a cover up is in progress
-@return (boolean) true if cover up in progress, false if not<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L570">line 570 of Lua/epidemic.lua</a>.
+ Private function to check if a cover up is in progress<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L569">line 569 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1__update_vaccination_cursor">function Epidemic:_updateVaccinationCursor()</a></h5>
  <p>
  Update how the cursor interacts with the hospital.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L299">line 299 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L306">line 306 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1add_contagious_patient">function Epidemic:addContagiousPatient(<span class="p">patient</span>)</a></h5>
  <p>
  Adds a new patient to the epidemic who is actively contagious: infected but
- not vaccinated or cured<br/><br/>
+not vaccinated or cured<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -275,11 +286,11 @@ logic that happens outside this class will call functions contained here.<br/><b
  <tr>
  <td class="n">patient</td>
  <td class="t">?</td>
- <td class="d">?</td>
+ <td class="d">Patient</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L112">line 112 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L118">line 118 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -304,21 +315,21 @@ logic that happens outside this class will call functions contained here.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L754">line 754 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L755">line 755 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1announce_end_of_epidemic">function Epidemic:announceEndOfEpidemic()</a></h5>
  <p>
  Plays the announcement for the end of the epidemic<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L233">line 233 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L240">line 240 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1announce_start_of_epidemic">function Epidemic:announceStartOfEpidemic()</a></h5>
  <p>
  Plays the announcement for the start of the epidemic<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L224">line 224 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L231">line 231 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -326,16 +337,14 @@ logic that happens outside this class will call functions contained here.<br/><b
  <p>
  Apply the compensation or fines where appropriate to the player as
 determined when the cover up was completed (@see finishCoverUp)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L488">line 488 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L486">line 486 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1calculate_infected_fine">function Epidemic:calculateInfectedFine(<span class="p">infected_count</span>)</a></h5>
  <p>
  Calculate the fine for having a given number of infected patients
---Used to determine the initial declaration fine as the cover up fine.
---@param infected_count (Integer) number of patients still infected
---@return fine (Integer) the fine amount<br/><br/>
+Used to determine the initial declaration fine as the cover up fine.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -345,30 +354,43 @@ determined when the cover up was completed (@see finishCoverUp)<br/><br/>
  </tr>
  <tr>
  <td class="n">infected_count</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">integer</td>
+ <td class="d"> Number of patients still infected</td>
+ </tr>
+ </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">integer</td>
+ <td class="d">fine The fine amount</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L349">line 349 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L356">line 356 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1cancel_epidemic">function Epidemic:cancelEpidemic()</a></h5>
  <p>
  For Cheat - Cancel the epidemic.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L735">line 735 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L736">line 736 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1check_if_ready_to_reveal">function Epidemic:checkIfReadyToReveal()</a></h5>
  <p>
  The epidemic is ready to be revealed to the player if any infected patient
- is fully diagnosed. N.B. because multiple epidemics are queued to become
- the "active" one, being ready to reveal does NOT guarantee an epidemic
- WILL be revealed to the player and may even terminate before they are even
- aware it existed.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L198">line 198 of Lua/epidemic.lua</a>.
+is fully diagnosed. N.B. because multiple epidemics are queued to become
+the "active" one, being ready to reveal does NOT guarantee an epidemic
+WILL be revealed to the player and may even terminate before they are even
+aware it existed.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L205">line 205 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -377,7 +399,7 @@ determined when the cover up was completed (@see finishCoverUp)<br/><br/>
  Check for conditions that one of the infected and not cured
 patient leaved the hospital. This discover epidemic to public instantly.
 So cover up must end earlier than the length of the timer.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L241">line 241 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L248">line 248 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -386,7 +408,7 @@ So cover up must end earlier than the length of the timer.<br/><br/>
  Check for conditions that no any uncured infected patients
 left in hospital. If so then cover up must end earlier than the
 length of the timer.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L260">line 260 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L267">line 267 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -396,41 +418,38 @@ length of the timer.<br/><br/>
 epidemic was started to be fair on the players so they don't instantly fail.
 Additionally if any patients die during an epidemic we also remove them,
 otherwise a player may never win the epidemic in such a case.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L271">line 271 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L278">line 278 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1clear_all_infected_patients">function Epidemic:clearAllInfectedPatients()</a></h5>
  <p>
  Remove all infected patients by vaccinating from the hospital and clear
- any epidemic-specific icons from their heads.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L382">line 382 of Lua/epidemic.lua</a>.
+any epidemic-specific icons from their heads.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L375">line 375 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1count_infected_patients">function Epidemic:countInfectedPatients()</a></h5>
  <p>
  Counts the number of patients that have been infected that are still
--- infected
--- @return infected_count (Integer) the number of patients still infected.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L317">line 317 of Lua/epidemic.lua</a>.
+infected<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L324">line 324 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1cover_up_time_is_up">function Epidemic:coverUpTimeIsUp()</a></h5>
  <p>
  Epidemic timer time is up<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L432">line 432 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L426">line 426 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1create_vaccination_actions">function Epidemic:createVaccinationActions(<span class="p">patient</span>, <span class="p">nurse</span>)</a></h5>
  <p>
  In response to a vaccination call by the vaccination candidate
- (@see makeVaccinationCandidateCallForNurse) perform the vaccination
- actions or deal with call if unable to vaccinate.
- @param patient (Patient) the patient who make the original call
- @param nurse (Nurse) the nurse attempting to vaccinate the patient<br/><br/>
+(@see makeVaccinationCandidateCallForNurse) perform the vaccination
+actions or deal with call if unable to vaccinate.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -440,13 +459,13 @@ otherwise a player may never win the epidemic in such a case.<br/><br/>
  </tr>
  <tr>
  <td class="n">patient</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Patient</td>
+ <td class="d"> the patient who make the original call</td>
  </tr>
  <tr>
  <td class="n">nurse</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Nurse</td>
+ <td class="d"> the nurse attempting to vaccinate the patient</td>
  </tr>
  </table>
  </p><p>
@@ -457,8 +476,7 @@ otherwise a player may never win the epidemic in such a case.<br/><br/>
  <h5><a name="_0_1_epidemic_1determine_fax_and_fines">function Epidemic:determineFaxAndFines(<span class="p">still_infected</span>)</a></h5>
  <p>
  Calculates the contents of the fax and the appropriate fines based on the
-result of a cover up, results are stored globally to the class to be applied later.
- @param still_infected (Integer) the number of patients still infected<br/><br/>
+result of a cover up, results are stored globally to the class to be applied later.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -468,35 +486,32 @@ result of a cover up, results are stored globally to the class to be applied lat
  </tr>
  <tr>
  <td class="n">still_infected</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">integer</td>
+ <td class="d"> the number of patients still infected</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L437">line 437 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L431">line 431 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1evacuate_hospital">function Epidemic:evacuateHospital()</a></h5>
  <p>
  Forces evacuation of the hospital - it makes ALL patients leave and storm out.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L533">line 533 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L531">line 531 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1finish_cover_up">function Epidemic:finishCoverUp()</a></h5>
  <p>
  Ends the cover up epidemic stage<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L411">line 411 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L405">line 405 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1get_best_vaccination_tile">function Epidemic:getBestVaccinationTile(<span class="p">nurse</span>, <span class="p">patient</span>)</a></h5>
  <p>
- Find the best tile to stand on to vaccinate a patient
- @param nurse (Nurse) the nurse performing the vaccination
- @param patient (Patient) the patient to be vaccinated
- @return best_x,best_y (Integer,nil) the best tiles to vaccinate from.<br/><br/>
+ Find the best tile to stand on to vaccinate a patient<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -506,13 +521,26 @@ result of a cover up, results are stored globally to the class to be applied lat
  </tr>
  <tr>
  <td class="n">nurse</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Nurse</td>
+ <td class="d"> the nurse performing the vaccination</td>
  </tr>
  <tr>
  <td class="n">patient</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Patient</td>
+ <td class="d"> the patient to be vaccinated</td>
+ </tr>
+ </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">integer?</td>
+ <td class="d">best_y The best tiles to vaccinate from.</td>
  </tr>
  </table>
  </p><p>
@@ -524,31 +552,29 @@ result of a cover up, results are stored globally to the class to be applied lat
  <p>
  Inspector had arrived at reception desk, or a hospital without a desk.
 Check if any infected still in hospital and determine final verdict.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L423">line 423 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L417">line 417 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1has_no_infected_patients">function Epidemic:hasNoInfectedPatients()</a></h5>
  <p>
- Are no infected patients, cured or still infected in the hospital?
-@returns true if so, false otherwise. (boolean)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L717">line 717 of Lua/epidemic.lua</a>.
+ Are no infected patients, cured or still infected in the hospital?<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L718">line 718 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1infect_other_patients">function Epidemic:infectOtherPatients()</a></h5>
  <p>
  Goes through all infected patients checking if there are any other patients
- in adjacent squares that can be infected, and if so infects them turning
- them into an infected patient too.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L123">line 123 of Lua/epidemic.lua</a>.
+in adjacent squares that can be infected, and if so infects them turning
+them into an infected patient too.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L130">line 130 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1interrupt_vaccination_actions">function Epidemic:interruptVaccinationActions(<span class="p">nurse</span>)</a></h5>
  <p>
- When the nurse is interrupted unreserve the patient and unassign the call.
- @param nurse (Nurse) the nurse whose vaccination actions we are interrupting<br/><br/>
+ When the nurse is interrupted unreserve the patient and unassign the call.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -558,21 +584,21 @@ Check if any infected still in hospital and determine final verdict.<br/><br/>
  </tr>
  <tr>
  <td class="n">nurse</td>
- <td class="t">?</td>
- <td class="d">?</td>
+ <td class="t">Nurse</td>
+ <td class="d"> the nurse whose vaccination actions we are interrupting</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L679">line 679 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L680">line 680 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1mark_for_vaccination">function Epidemic:markForVaccination(<span class="p">patient</span>)</a></h5>
  <p>
  Show a patient is able to be vaccinated, this is shown to the player by
- changing the icon, once a player has been marked for vaccination they may
- possibly become a vaccination candidate. Marking is done by clicking
- the player and can only happen during a cover up.<br/><br/>
+changing the icon, once a player has been marked for vaccination they may
+possibly become a vaccination candidate. Marking is done by clicking
+the player and can only happen during a cover up.<br/><br/>
  <strong>Parameters:</strong>
  <table class="params">
  <tr>
@@ -587,51 +613,48 @@ Check if any infected still in hospital and determine final verdict.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L305">line 305 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L312">line 312 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1mark_patients_as_passed_reception">function Epidemic:markPatientsAsPassedReception()</a></h5>
  <p>
  For compatibility. Mark all the current patients who are in the hospital
---but not in the reception queues as being "passed reception" used to decide
---who is evacuated @see evacuateHospital. For new patients they are marked
---as they leave the reception desks.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L511">line 511 of Lua/epidemic.lua</a>.
+but not in the reception queues as being "passed reception" used to decide
+who is evacuated @see evacuateHospital. For new patients they are marked
+as they leave the reception desks.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L509">line 509 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1marked_patients_call_for_vaccination">function Epidemic:markedPatientsCallForVaccination()</a></h5>
  <p>
  During a cover up every patient marked for vaccination (clicked)
- creates a call to be vaccinated by a nurse - patients must also be static
- (seated or standing queuing)<br/><br/>
+creates a call to be vaccinated by a nurse - patients must also be static
+(seated or standing queuing)<br/><br/>
  <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L585">line 585 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1resolve_declaration">function Epidemic:resolveDeclaration()</a></h5>
  <p>
- When the player chooses to declare the epidemic instead of trying
- to cover up it from the initial faxes - ends the epidemic immediately
- after applying fine.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L369">line 369 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L366">line 366 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1reveal_epidemic">function Epidemic:revealEpidemic()</a></h5>
  <p>
  Show the player the have an epidemic - send a fax
- This happens when the epidemic is chosen to the be
- the "active" epidemic out of all the queued ones.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L214">line 214 of Lua/epidemic.lua</a>.
+This happens when the epidemic is chosen to the be
+the "active" epidemic out of all the queued ones.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L221">line 221 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1send_initial_fax">function Epidemic:sendInitialFax()</a></h5>
  <p>
  Sends the initial fax to the player when the epidemic is revealed.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L330">line 330 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L337">line 337 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -639,30 +662,30 @@ Check if any infected still in hospital and determine final verdict.<br/><br/>
  <p>
  Send the results of the cover up to the player - will be a
 success/compensation or fail/fines + reputation hit<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L544">line 544 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L542">line 542 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1show_appropriate_advice_messages">function Epidemic:showAppropriateAdviceMessages()</a></h5>
  <p>
  Make the advisor show appropriate messages under certain
- conditions of the epidemic.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L695">line 695 of Lua/epidemic.lua</a>.
+conditions of the epidemic.<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L696">line 696 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1spawn_inspector">function Epidemic:spawnInspector()</a></h5>
  <p>
  Spawns the inspector who will walk to the reception desk.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L551">line 551 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L549">line 549 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1start_cover_up">function Epidemic:startCoverUp()</a></h5>
  <p>
  When the player chooses to begin the cover up over declaring from the
- initial fax (@see sendInitialFax)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L395">line 395 of Lua/epidemic.lua</a>.
+initial fax<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L388">line 388 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -670,29 +693,28 @@ success/compensation or fail/fines + reputation hit<br/><br/>
  <p>
  The epidemic tick - currently the same rate as the hospital's tick but
 not necessary dependent on it - could potentially be reduced for performance.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L99">line 99 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L105">line 105 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1toggle_vaccination_mode">function Epidemic:toggleVaccinationMode()</a></h5>
  <p>
  Toggle the vaccination mode changes how the cursor interacts with
- the hospital. Toggled by pressing the button on the watch
-(@see UIWatch:UIWatch)<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L285">line 285 of Lua/epidemic.lua</a>.
+the hospital. Toggled by pressing the button on the watch<br/><br/>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L292">line 292 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1try_announce_inspector">function Epidemic:tryAnnounceInspector()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L723">line 723 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L724">line 724 of Lua/epidemic.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_epidemic_1turn_off_vaccination_mode">function Epidemic:turnOffVaccinationMode()</a></h5>
  <p>
  Turn off vaccination cursor mode<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L293">line 293 of Lua/epidemic.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/epidemic.lua#L300">line 300 of Lua/epidemic.lua</a>.
  </p>
  </div>
 </div>

@@ -108,6 +108,9 @@ the other Lua code.</h3>
  <a href="_0_1_graphics.html#_0_1_graphics_1load_menu_font">loadMenuFont</a>()
  </li>
  <li class="self">
+ <a href="_0_1_graphics.html#_0_1_graphics_1load_p_n_g">loadPNG</a>(<span class="p">name</span>, <span class="p">width</span>, <span class="p">height</span>, <span class="p">dir</span>, <span class="p">flags</span>)
+ </li>
+ <li class="self">
  <a href="_0_1_graphics.html#_0_1_graphics_1load_palette">loadPalette</a>(<span class="p">_</span>, <span class="p">name</span>)
  </li>
  <li class="self">
@@ -194,7 +197,7 @@ the other Lua code.</h3>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L69">line 69 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L76">line 76 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -214,13 +217,13 @@ the other Lua code.</h3>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L494">line 494 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L531">line 531 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1__is_language_supported_by_t_h_assets">function Graphics:_isLanguageSupportedByTHAssets()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L535">line 535 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L572">line 572 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -255,8 +258,21 @@ the other Lua code.</h3>
  <td class="d">?</td>
  </tr>
  </table>
+ <strong>&nbsp;Returns:</strong>
+ <table class="return">
+ <tr>
+ <th class="n"></th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n"></td>
+ <td class="t">string,</td>
+ <td class="d">string # The palette and a string representing the palette converted to greyscale</td>
+ </tr>
+ </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L315">line 315 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L320">line 320 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -276,7 +292,7 @@ the other Lua code.</h3>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L131">line 131 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L138">line 138 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -328,39 +344,39 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L652">line 652 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L689">line 689 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1__make_blue_palette_for_floating_banknote">function Graphics:_makeBluePaletteForFloatingBanknote()</a></h5>
  <p>
  Build a copy of the main palette with green hues rotated to blue.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L873">line 873 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L910">line 910 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1__on_change_u_i_scale">function Graphics:_onChangeUIScale()</a></h5>
  <p>
  Reload any assets that depend on the actual ui scale<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L520">line 520 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L557">line 557 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1all_palettes">function Graphics:allPalettes()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L356">line 356 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L361">line 361 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1arabic_numerals">function Graphics:arabicNumerals()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L816">line 816 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L853">line 853 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1draw_numbers_from_unicode">function Graphics:drawNumbersFromUnicode()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L823">line 823 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L860">line 860 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -397,7 +413,7 @@ credited to the balance. Original banknote art; only its palette differs.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L910">line 910 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L947">line 947 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -417,19 +433,19 @@ credited to the balance. Original banknote art; only its palette differs.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L348">line 348 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L353">line 353 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1get_u_i_scale">function Graphics:getUIScale()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1191">line 1191 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1229">line 1229 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1get_window_display_scale">function Graphics:getWindowDisplayScale()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1206">line 1206 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1244">line 1244 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -449,7 +465,7 @@ credited to the balance. Original banknote art; only its palette differs.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L435">line 435 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L472">line 472 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -474,13 +490,13 @@ credited to the balance. Original banknote art; only its palette differs.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L827">line 827 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L864">line 864 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1load_builtin_font">function Graphics:loadBuiltinFont()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L410">line 410 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L447">line 447 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -515,7 +531,7 @@ credited to the balance. Original banknote art; only its palette differs.<br/><b
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L248">line 248 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L253">line 253 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -577,7 +593,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L750">line 750 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L787">line 787 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -641,7 +657,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L708">line 708 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L745">line 745 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -650,7 +666,7 @@ size.<br/><br/>
  Tries to load the font file given in the config file as unicode_font.
 If it is not found it tries to use the font file from the compile setting WITH_FONT,
 or look for one in the CorsixTH folder, the grandparent of this file.<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L177">line 177 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L181">line 181 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -680,7 +696,7 @@ or look for one in the CorsixTH folder, the grandparent of this file.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L360">line 360 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L365">line 365 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -747,7 +763,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L597">line 597 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L634">line 634 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -767,14 +783,55 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L229">line 229 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L234">line 234 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1load_menu_font">function Graphics:loadMenuFont()</a></h5>
  <p>
  Utility function to return preferred font for main menu ui<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L539">line 539 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L576">line 576 of Lua/graphics.lua</a>.
+ </p>
+ </div>
+ <div class="method">
+ <h5><a name="_0_1_graphics_1load_p_n_g">function Graphics:loadPNG(<span class="p">name</span>, <span class="p">width</span>, <span class="p">height</span>, <span class="p">dir</span>, <span class="p">flags</span>)</a></h5>
+ <p>
+ Load a bitmap from a png file<br/><br/>
+ <strong>Parameters:</strong>
+ <table class="params">
+ <tr>
+ <th class="n">Name</th>
+ <th class="t">Type</th>
+ <th>Description</th>
+ </tr>
+ <tr>
+ <td class="n">name</td>
+ <td class="t">string</td>
+ <td class="d"> The file name of the png without the .png extension</td>
+ </tr>
+ <tr>
+ <td class="n">width</td>
+ <td class="t">?</td>
+ <td class="d">? (integer) The width of the bitmap. Defaults to 640</td>
+ </tr>
+ <tr>
+ <td class="n">height</td>
+ <td class="t">?</td>
+ <td class="d">? (integer) The height of the bitmap. Defaults to 480</td>
+ </tr>
+ <tr>
+ <td class="n">dir</td>
+ <td class="t">?</td>
+ <td class="d">? (string) The directory of the bitmap. Defaults to Bitmap</td>
+ </tr>
+ <tr>
+ <td class="n">flags</td>
+ <td class="t">?</td>
+ <td class="d">? (table) Additional flags for loading the bitmap</td>
+ </tr>
+ </table>
+ </p><p>
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L375">line 375 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -800,7 +857,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1182">line 1182 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1220">line 1220 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -821,42 +878,42 @@ size.<br/><br/>
  </tr>
  <tr>
  <td class="n">width</td>
- <td class="t">integer</td>
- <td class="d"> The width of the bitmap. Defaults to 640</td>
+ <td class="t">?</td>
+ <td class="d">? (integer) The width of the bitmap. Defaults to 640</td>
  </tr>
  <tr>
  <td class="n">height</td>
- <td class="t">integer</td>
- <td class="d"> The height of the bitmap. Defaults to 480</td>
+ <td class="t">?</td>
+ <td class="d">? (integer) The height of the bitmap. Defaults to 480</td>
  </tr>
  <tr>
  <td class="n">dir</td>
- <td class="t">string</td>
- <td class="d"> The directory of the bitmap. Defaults to QData</td>
+ <td class="t">?</td>
+ <td class="d">? (string) The directory of the bitmap. Defaults to QData</td>
  </tr>
  <tr>
  <td class="n">_paldir</td>
- <td class="t">string</td>
- <td class="d"> ignored</td>
+ <td class="t">?</td>
+ <td class="d">? (string) ignored</td>
  </tr>
  <tr>
  <td class="n">pal</td>
- <td class="t">string</td>
- <td class="d"> The name of the palette</td>
+ <td class="t">?</td>
+ <td class="d">? (string) The name of the palette</td>
  </tr>
  <tr>
  <td class="n">_transparent_255</td>
- <td class="t">boolean</td>
- <td class="d"> ignored</td>
+ <td class="t">?</td>
+ <td class="d">? (boolean) ignored</td>
  </tr>
  <tr>
  <td class="n">flags</td>
- <td class="t">table</td>
- <td class="d"> Additional flags for loading the bitmap</td>
+ <td class="t">?</td>
+ <td class="d">? (table) Additional flags for loading the bitmap</td>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L370">line 370 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L407">line 407 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -905,27 +962,27 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L929">line 929 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L966">line 966 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1on_change_language">function Graphics:onChangeLanguage()</a></h5>
  <p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L468">line 468 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L505">line 505 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1on_change_resolution">function Graphics:onChangeResolution()</a></h5>
  <p>
  Call when the render size changes<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L510">line 510 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L547">line 547 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
  <h5><a name="_0_1_graphics_1on_change_u_i_scale">function Graphics:onChangeUIScale()</a></h5>
  <p>
  Call when the configured ui_scale is changed<br/><br/>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L505">line 505 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L542">line 542 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -945,7 +1002,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L486">line 486 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L523">line 523 of Lua/graphics.lua</a>.
  </p>
  </div>
  <div class="method">
@@ -965,7 +1022,7 @@ size.<br/><br/>
  </tr>
  </table>
  </p><p>
- <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L966">line 966 of Lua/graphics.lua</a>.
+ <strong>Declared on:</strong> <a href="http://www.github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Lua/graphics.lua#L1003">line 1003 of Lua/graphics.lua</a>.
  </p>
  </div>
 </div>
